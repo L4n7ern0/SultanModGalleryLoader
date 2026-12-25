@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>ModGalleryLoader</AssemblyName>
+    <RootNamespace>ModGalleryLoader</RootNamespace>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sultan's Game</GameDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GameDir)\dotnet\System.Private.CoreLib.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\System.Runtime.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\mscorlib.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\netstandard.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\System.Collections.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\System.Linq.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\System.Text.RegularExpressions.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\System.IO.FileSystem.dll" Private="false" />
+    <Reference Include="$(GameDir)\dotnet\System.Console.dll" Private="false" />
+
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\core\Il2CppInterop.Common.dll" Private="false" />
+
+    <Reference Include="$(GameDir)\BepInEx\interop\Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\Game.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\Core.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\Common.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\Base.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+</Project>
