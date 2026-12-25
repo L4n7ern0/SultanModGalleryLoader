@@ -1,5 +1,7 @@
 # SultanModGalleryLoader
 
+![SultanModGalleryLoader Cover](preview.png)
+
 面向《苏丹的游戏》（*Sultan's Game*）的 **BepInEx 6 IL2CPP** 画廊补全与立绘展示增强插件。
 
 ## 主要功能
@@ -48,6 +50,7 @@ SultanModGalleryLoader/
 ├── scripts/
 │   ├── deploy.ps1
 │   └── publish_init.ps1
+├── preview.png
 ├── LICENSE
 └── README.md
 ```
